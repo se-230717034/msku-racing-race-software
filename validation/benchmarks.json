@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "classification": "SYNTHETIC_ANALYTICAL_BENCHMARK_NOT_VEHICLE_DATA",
+  "units": "SI",
+  "common": {"youngPa": 210000000000, "areaM2": 0.0002, "inertiaM4": 8e-9, "lengthM": 1.2, "forceN": 100},
+  "cases": [
+    {"id": "axial_bar", "formula": "PL/(EA)", "expected": 2.857142857142857e-6, "unit": "m"},
+    {"id": "cantilever_tip", "formula": "-PL^3/(3EI)", "expected": -0.03428571428571428, "unit": "m"},
+    {"id": "simply_supported_center", "formula": "-PL^3/(48EI)", "expected": -0.0021428571428571425, "unit": "m"},
+    {"id": "circular_shaft_torsion", "formula": "TL/(GJ), G=E/[2(1+nu)], J=pi*r^4/2", "poisson": 0.3, "radiusM": 0.012, "torqueNm": 25, "expected": 0.011403297289432535, "unit": "rad"},
+    {"id": "three_bar_truss", "formula": "-P/(EA)[Ld/(2sin(theta)^2)+L/(4tan(theta)^2)]", "spanM": 2, "heightM": 0.75, "expected": -6.25e-6, "unit": "m"}
+  ]
+}
